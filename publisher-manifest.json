@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "template_version": "612e752c89f695570dfa",
+  "page_size": 20,
+  "site_id": "cebd3c5f9fd2620bf720f81d",
+  "owner": "kutxvvg3w",
+  "repo": "page-528d6290ce393420176c9edb",
+  "title": "一元机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "528d6290ce393420176c9edb",
+      "a": "一元机场",
+      "b": "2026最新注册地址",
+      "entity": "一元机场",
+      "brand": "一元机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "058ad65c25ea7319a97e636a18754c23b95f70ee343fe626d59f76c30f9c1a19",
+      "content": {
+        "primary_entity": "一元机场",
+        "keyword1": "一元机场",
+        "keyword2": "2026最新注册地址",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档订阅，分别对应每月 100GB、300GB 和 1000GB 流量，可同时在线 3 台、5 台和 20 台设备。旗舰版配置 IPLC 专线用于游戏加速，团队版带 VIP 高带宽节点与定制路由，年付方案分别为 ¥150、¥350 和 ¥850。",
+          "AI_HERO_SUBTITLE": "一元机场：按设备与流量选订阅",
+          "AI_HERO_INTRO": "一元机场面向需要海外网络加速的用户，提供基础版、旗舰版和团队版三档套餐。每档套餐在流量、设备数量和节点类型上有所区分，用户可结合自己的使用设备数量、流媒体需求和预算来选择合适的方案。",
+          "AI_VISUAL_TITLE": "一元机场套餐对比",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队需求",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付方案分别为 ¥150/¥350/¥850",
+          "AI_FEATURES_TITLE": "一元机场套餐特点",
+          "AI_FEATURES_INTRO": "三档套餐在流量、设备数量和节点类型上依次提升，按实际使用强度选择即可。",
+          "AI_FEATURE_TITLE_1": "流量按需选择",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常用量匹配。",
+          "AI_FEATURE_TITLE_2": "设备数量区分",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，多设备用户可选高配。",
+          "AI_FEATURE_TITLE_3": "节点类型差异",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，团队版有 VIP 高带宽节点，普通线路基础版即可。",
+          "AI_CLIENTS_TITLE": "一元机场客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，不同平台有各自的订阅导入方式，参照客户端文档配置即可。",
+          "AI_PLANS_TITLE": "一元机场套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150、¥350、¥850。比较流量、设备数和节点类型后选择。",
+          "AI_GUIDE_TITLE": "一元机场订阅配置步骤",
+          "AI_GUIDE_INTRO": "选定套餐后，确认设备与客户端版本，再按客户端文档导入订阅信息。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与所选客户端版本是否匹配，需要时更新客户端。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅信息，完成后即可连接使用。",
+          "AI_FAQ_TITLE": "一元机场常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一元机场三档套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "看设备数量和月流量：单人或少量设备可选基础版 100GB/3 台；多设备加流媒体选旗舰版 300GB/5 台；团队协作或大流量选团队版 1000GB/20 台。",
+          "AI_FAQ_QUESTION_2": "年付比月付划算多少？",
+          "AI_FAQ_ANSWER_2": "基础版月付 ¥15，年付 ¥150，相当于十个月价格；旗舰版月付 ¥35，年付 ¥350；团队版月付 ¥85，年付 ¥850，长期使用可考虑年付。",
+          "AI_FAQ_QUESTION_3": "一台设备可以登录多个客户端吗？",
+          "AI_FAQ_ANSWER_3": "套餐按同时在线设备数量限制，不同客户端登录会占用设备名额，具体可参考所选套餐的设备数量说明。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线针对游戏加速优化，适合对延迟敏感的游戏或实时应用，旗舰版同时提供全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_5": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "购买后在用户中心获取订阅链接，复制到对应客户端中导入，不同平台操作略有差异，参照客户端文档完成。",
+          "AI_CLOSING_TITLE": "一元机场订阅选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选好套餐，按客户端文档完成订阅配置即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_generation": {
+          "version": 5,
+          "task": "528d6290ce393420176c9edb",
+          "related_topics": []
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rtwrgum.cn",
+    "host": "cn.rtwrgum.cn",
+    "kind": "subdomain"
+  },
+  "friendlinks": [
+    {
+      "host": "rtwrgum.cn",
+      "url": "https://rtwrgum.cn/",
+      "label": "超级跑车(CJPC)",
+      "apex": "rtwrgum.cn",
+      "kind": null,
+      "identity": "wangbadani1/page-66548c07f2bdd74f61ba4cc0"
+    },
+    {
+      "host": "nijcrjv.cn",
+      "url": "https://nijcrjv.cn/",
+      "label": "一元机场",
+      "apex": "nijcrjv.cn",
+      "kind": null,
+      "identity": "qcmxgvja/page-e23f786fffa155d61c33f156"
+    },
+    {
+      "host": "njlfmm.cn",
+      "url": "https://njlfmm.cn/",
+      "label": "一元机场",
+      "apex": "njlfmm.cn",
+      "kind": null,
+      "identity": "rrwvhebydh/page-681f7721649366a078df7e68"
+    }
+  ],
+  "file_hashes": {
+    "assets/6f0f3b111882a70a065487b0.webp": "0a1cfad51249dbd15c9b5a79bf626e1bce570101897715087d01c5c054c175d2",
+    "assets/3dcb7b5ce4a0e52fa8237907.png": "2874cca72d3a131a258b003787edb3ce0bab6c1ab0afbfdfb0b626d59549c9ae",
+    "index.html": "eee1d8cf116ed27f53125136a7afdbc9ea79e9aab76b58cbccb7870b7fd90aae",
+    "sitemap.xml": "f1bd1dd7200a8c8892f56436f2f789ce1ddd0efa64a0fb59c6a3c9fd5bca2f97",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f765ccf1aff80a2fd2de06ba1c3610fa513c6d7c0d42cc2f2612630aa3b265de",
+    "robots.txt": "a78bfdf801c90f09ab4b9d949c0bd0c7e0d58bb3105efb83e1d836dfd3fd9687",
+    "0fc658b50b26909a55e7c1d27929b692.txt": "85d8e040c9fd5ea7c5e3c0a77376a76f3aeccf4305c5ed9079564452cb567889"
+  },
+  "revision": "71e2e76a74d491d23574e3b53802286f74d55beaf90c72301463adb1f32b5ab4"
+}
